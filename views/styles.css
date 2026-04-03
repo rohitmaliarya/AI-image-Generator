@@ -1,7 +1,7 @@
 :root {
-    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    --primary-color: #667eea;
-    --primary-dark: #5568d3;
+    --primary-gradient: linear-gradient(135deg, #e90909 0%, hsl(314, 93%, 65%) 100%);
+    --primary-color: #020304;
+    --primary-dark: #dd640e;
     --secondary-color: #764ba2;
     --accent-color: #f093fb;
     --text-primary: #2d3748;
